@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explore Heritage Tours</title>
+
+<style>
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f4f6f8;
+  color: #333;
+}
+
+/* ===== NAVBAR ===== */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #0a3d62;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+}
+.heror{
+   background-image: url("ethiopia.jpg");
+  background-size: cover;        /* fills entire area */
+  background-position: center;  /* center focus */
+  background-repeat: no-repeat;
+}
+.logo {
+  color: #fff;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+}
+
+.nav-links li {
+  margin-left: 25px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #feca57;
+}
+
+/* ===== HERO ===== */
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url("hero.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+}
+
+/* ===== SECTIONS ===== */
+section {
+  padding: 80px 50px;
+}
+
+section h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 32px;
+}
+
+/* ===== HERITAGE CARDS ===== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 15px;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  color: #0a3d62;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+/* ===== TOUR AGENT ===== */
+.agent {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  align-items: center;
+  justify-content: center;
+}
+
+.agent img {
+  width: 260px;
+  border-radius: 50%;
+  filter: drop-shadow(0 15px 25px rgba(0,0,0,0.3));
+}
+
+.agent-info {
+  max-width: 500px;
+}
+
+.agent-info h3 {
+  margin-bottom: 10px;
+  color: #0a3d62;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: #0a3d62;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+  }
+
+  .nav-links {
+    margin-top: 10px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="logo">Heritage Tours</div>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#heritage">Heritage</a></li>
+    <li><a href="#agent">Tour Agent</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+ <div class="heror">
+    
+
+<div id="home" class="hero">
+  <div class="ethiopia">
+    <h1>Explore World Heritage</h1>
+    <p>Discover culture, history, and unforgettable destinations</p>
+  </div>
+</div>
+</div>
+<!-- HERITAGE SECTION -->
+<section id="heritage">
+  <h2>Historical Destinations</h2>
+
+  <div class="cards">
+    <div class="card">
+      <img src="lalibela.jpg">
+      <div class="card-content">
+        <h3>Lalibela</h3>
+        <p>Rock-hewn churches carved from stone, symbolizing faith and history.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="aksum.jpg">
+      <div class="card-content">
+        <h3>Aksum</h3>
+        <p>Ancient city famous for obelisks and early civilization.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="fasiledes.jpg">
+      <div class="card-content">
+        <h3>Fasil Ghebbi</h3>
+        <p>Royal enclosure with castles reflecting medieval architecture.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="Harar.jpg">
+      <div class="card-content">
+        <h3>Harar Jugol</h3>
+        <p>Historic walled city known for culture and tradition.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="Gonder.webp">
+      <div class="card-content">
+        <h3>Gondar</h3>
+        <p>Historical city with castles and royal heritage.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOUR AGENT -->
+<section id="agent">
+  <h2>Meet Your Tour Agent</h2>
+
+  <div class="agent">
+    <img src="Selassie.webp">
+    <div class="agent-info">
+      <h3>Habtamu Sisay</h3>
+      <p>
+        Professional tour agent with experience in heritage tourism.
+        Specializes in guided cultural tours and historical exploration.
+      </p>
+      <p><strong>Email:</strong> habtamu@example.com</p>
+      <p><strong>Phone:</strong> +251 930 157 375</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+  <p>© 2025 Heritage Tours | All Rights Reserved</p>
+</footer>
+
+<script>
+// Simple navbar shadow on scroll
+window.addEventListener("scroll", () => {
+  const nav = document.querySelector("nav");
+  nav.style.boxShadow = window.scrollY > 50
+    ? "0 5px 15px rgba(0,0,0,0.3)"
+    : "none";
+});
+</script>
+
+</body>
+</html>
